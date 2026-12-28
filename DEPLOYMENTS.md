@@ -4,6 +4,7 @@
 |---|---|---|---|---|---|
 | V28 | Umi | 2026-12-28 10:33（建置開始） | [PR #1 / 7704321](https://github.com/JackHsiao530/moonshadow-ninja/commit/7704321e0caaeb73b5a367ddd3224de0018c281d) | 空中演出自始至終保持刀刃朝下；首次 GitHub Pages 部署 | [Actions #1 成功](https://github.com/JackHsiao530/moonshadow-ninja/actions/runs/52210395106)；Jack 確認可瀏覽 |
 | V29 | dot（Dot-umi） | 2026-12-28 14:42（建置開始） | [PR #3 / e7dfd5b](https://github.com/JackHsiao530/moonshadow-ninja/commit/e7dfd5b395accfe02077473892839557d273ccd6) | 蒼真站立待機自然垂手、肩髖水平，其他 42 組試修 clip 不變 | [Actions #3 成功](https://github.com/JackHsiao530/moonshadow-ninja/actions/runs/52241657882)；已確認公開頁面 V29 badge；雲端不支援 WebGL |
-| V30 | dot（Dot-umi） | 待部署 | dot/v30-male-relaxed-idle（基於 e7dfd5b） | 男角柔軟關節、呼吸與重心微移；其他 42 組試修 clip 不變 | 121 個取樣無嚴重網格拉伸，腳踝位移小於 0.1 mm；待 PR／Pages／真實瀏覽器驗證 |
+| V30 | dot（Dot-umi） | 2026-12-28 15:02（建置開始） | [PR #4 / d3a0c30](https://github.com/JackHsiao530/moonshadow-ninja/commit/d3a0c30aeb924f7162c70d0a1f7e4098aa62f4e5) | 男角柔軟關節、呼吸與重心微移；其他 42 組試修 clip 不變 | [Actions #4 成功](https://github.com/JackHsiao530/moonshadow-ninja/actions/runs/52244329784)；公開 HTML 與驗證版本逐位元一致；雲端不支援 WebGL |
+| V31 | Dot-umi | 待部署 | dot/v31-male-alert-idle（基於 8f89fa1） | 蒼真 40 秒自然警覺待機：呼吸、重心轉移、環顧、手腕放鬆；另 42 組試修 clip 不變 | 801 個姿勢取樣無嚴重網格拉伸（>3 倍且增加 >2.5 cm），腳踝位移 <0.1 mm；多視角 CPU 模型檢視；待 PR 合併、Pages 與真實 WebGL／手機播放驗證 |
 
 後續更新請記錄版本、部署者、時間、commit/PR 與實際部署狀態。
