@@ -8,6 +8,7 @@
 | V31 | Dot-umi | 2026-12-28 16:26（合併） | [PR #10 / eddaa52](https://github.com/JackHsiao530/moonshadow-ninja/commit/eddaa528607b1f139d299e7e533558d93e568f9b) | 蒼真 40 秒自然警覺待機：呼吸、重心轉移、環顧、手腕放鬆；另 42 組試修 clip 不變 | [PR #11 後 Pages 成功](https://github.com/JackHsiao530/moonshadow-ninja/actions/runs/52256587511)；公開 HTML 與驗證檔逐位元一致；Jack 回饋動作仍偏保守、循環過長 |
 | V32 | Dot-umi | 2026-12-28 16:34（合併） | [PR #12 / c1c7d9d](https://github.com/JackHsiao530/moonshadow-ninja/commit/c1c7d9dfb1b63fbc7b3477d98c7580e2dfd38e07) | 蒼真 14 秒站立待機，第一秒內轉頭換重心，中段抬手放鬆、再望另一側；另 42 組試修 clip 不變 | [Actions 成功](https://github.com/JackHsiao530/moonshadow-ninja/actions/runs/52257787839)；公開 HTML 與驗證檔逐位元一致 |
 | V33 | Dot-umi | 2026-12-28 16:48（合併） | [PR #13 / dfb225e](https://github.com/JackHsiao530/moonshadow-ninja/commit/dfb225e62b421c08b9edbbe884e4057eea5e0d3c) | 蒼真持刀守勢馬步與橫刀姿態，左拳後收，保持微幅呼吸；另 42 組試修 clip 不變 | [Actions 成功](https://github.com/JackHsiao530/moonshadow-ninja/actions/runs/52259941250)；公開 HTML 與驗證檔逐位元一致 |
-| V34 | Dot-umi | 待部署 | dot/v34-male-centered-guard（基於 dfb225e） | 蒼真持刀守勢的右臂及視覺道具位置移至身前；馬步、左臂與其他 42 組試修 clip 不變 | 121 個姿勢取樣無嚴重網格拉伸；CPU 四視角檢視；待 PR 合併及實際 WebGL／手機驗證 |
+| V34 | Dot-umi | 2026-12-28 16:56（合併） | [PR #14 / cf214d8](https://github.com/JackHsiao530/moonshadow-ninja/commit/cf214d82b1f18385ae334b2de3f6eb207757f2aa) | 蒼真持刀守勢的右臂及視覺道具位置移至身前；另 42 組試修 clip 不變 | [Actions 成功](https://github.com/JackHsiao530/moonshadow-ninja/actions/runs/52261158010)；公開 HTML 與驗證檔逐位元一致 |
+| V35 | Dot-umi | 待部署 | dot/v35-male-low-guard（基於 cf214d8） | 蒼真右前方低持道具的角色姿態、馬步降低約 7 cm；另 42 組試修 clip 不變 | 121 個取樣無嚴重網格拉伸；CPU 四視角檢查，守勢專用顯示轉向切換驗證通過；待 PR 合併及實際 WebGL／手機驗證 |
 
 後續更新請記錄版本、部署者、時間、commit/PR 與實際部署狀態。
