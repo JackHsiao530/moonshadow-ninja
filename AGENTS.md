@@ -17,7 +17,7 @@
 
 ## 身分與分工（2026-12-28 起）
 - Jack（JackHsiao530）是專案擁有者，負責指派任務與最後 merge。
-- Umi 以 GitHub 帳號 Umi1206-Muse 操作，branch 前綴 `umi/`。
+- Umi 以 GitHub 帳號 Muse-umi 操作，branch 前綴 `umi/`。
 - dot 以自己的 GitHub 機器人帳號 `Dot-umi` 操作，branch 前綴 `dot/`，不以 Jack 本人帳號推送。
 - 每位 agent 只推自己的 branch，不直接 push main；成果一律開 PR，由 Jack review 後 merge。
 - 同一時間不修改同一組動作或同一檔案；動手前先看 open PR 與最新 main，避免衝突。
