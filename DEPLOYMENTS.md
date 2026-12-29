@@ -10,6 +10,7 @@
 | V33 | Dot-umi | 2026-12-28 16:48（合併） | [PR #13 / dfb225e](https://github.com/JackHsiao530/moonshadow-ninja/commit/dfb225e62b421c08b9edbbe884e4057eea5e0d3c) | 蒼真持刀守勢馬步與橫刀姿態，左拳後收，保持微幅呼吸；另 42 組試修 clip 不變 | [Actions 成功](https://github.com/JackHsiao530/moonshadow-ninja/actions/runs/52259941250)；公開 HTML 與驗證檔逐位元一致 |
 | V34 | Dot-umi | 2026-12-28 16:56（合併） | [PR #14 / cf214d8](https://github.com/JackHsiao530/moonshadow-ninja/commit/cf214d82b1f18385ae334b2de3f6eb207757f2aa) | 蒼真持刀守勢的右臂及視覺道具位置移至身前；另 42 組試修 clip 不變 | [Actions 成功](https://github.com/JackHsiao530/moonshadow-ninja/actions/runs/52261158010)；公開 HTML 與驗證檔逐位元一致 |
 | V35 | Dot-umi | 2026-12-29 03:46（合併） | [PR #15 / f4b6130](https://github.com/JackHsiao530/moonshadow-ninja/commit/f4b6130d83f3e2a1628bdc8967bd3bcea3fa4c30) | 蒼真右前方低持道具的角色姿態、馬步降低約 7 cm；另 42 組試修 clip 不變 | [Actions 成功](https://github.com/JackHsiao530/moonshadow-ninja/actions/runs/52371911754)；公開 HTML 與驗證檔逐位元一致；實際 WebGL／手機待驗證 |
-| V36 | Dot-umi | 待部署 | dot/v36-male-compact-guard（基於 f4b6130） | 蒼真左手微張、上胸微收、肩部略前包；保留低馬步與右手位置，其他 42 組試修 clip 不變 | 121 個取樣無嚴重網格拉伸；CPU 四視角與五組手部／頭胸網格頂點間距取樣；原守勢顯示轉向切換驗證通過；待合併及實際 WebGL／手機驗證 |
+| V36 | Dot-umi | 2026-12-29 04:18（合併） | [PR #16 / 6bb3450](https://github.com/JackHsiao530/moonshadow-ninja/commit/6bb3450d218ee1f9d3d44edccef5e9b1869f8063) | 蒼真左手微張、上胸微收、肩部略前包；保留低馬步與右手位置，其他 42 組試修 clip 不變 | [Actions 成功](https://github.com/JackHsiao530/moonshadow-ninja/actions/runs/52377499984)；公開 HTML 與驗證檔逐位元一致；實際 WebGL／手機待驗證 |
+| V37 | Dot-umi | 待部署 | dot/v37-male-guard-refinement（基於 6bb3450） | 蒼真持刀守勢上胸再左轉、左肘降低約 12 cm、左掌降至下巴附近，保留馬步、右手與其餘 42 組試修動畫 | 121 個取樣無嚴重網格拉伸；CPU 四視角與五組手部／頭胸網格頂點間距取樣；視覺道具守勢專用切換通過；待合併及實際 WebGL／手機驗證 |
 
 後續更新請記錄版本、部署者、時間、commit/PR 與實際部署狀態。
