@@ -1,8 +1,8 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>月影忍法帖 · 動作研究室 V41｜Dot-umi</title>
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>月影忍法帖 · 動作研究室 V42｜Dot-umi</title>
 <style>
 :root{color-scheme:dark;--bg:#10151c;--panel:#1a222c;--line:#35414d;--muted:#a8b5c3;--accent:#f4c986;--text:#edf1f4}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,"PingFang TC","Noto Sans TC",sans-serif}button,select,input{font:inherit}button,select{color:var(--text);background:#26313e;border:1px solid var(--line);border-radius:8px;min-height:44px;padding:9px 12px;cursor:pointer}button[aria-pressed=true],button.primary{background:var(--accent);color:#241e17;border-color:var(--accent);font-weight:700}button:disabled{opacity:.45;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #ffe2a9;outline-offset:2px}header{max-width:1440px;margin:auto;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px}header h1{font-size:20px;margin:1px 0;letter-spacing:1px}header small{color:var(--muted)}.badge{font-size:12px;color:var(--accent);border:1px solid #796344;border-radius:20px;padding:6px 10px;white-space:nowrap}.layout{display:grid;grid-template-columns:minmax(0,1fr) 338px;max-width:1440px;margin:auto;gap:14px;padding:0 20px 20px}.stage{min-width:0;background:#1a222c;border:1px solid var(--line);border-radius:14px;overflow:hidden}.viewport{position:relative;height:clamp(320px,64vh,680px);background:#252f39;touch-action:none}.viewport canvas{display:block;width:100%;height:100%;touch-action:none}.hud{position:absolute;inset:12px 12px auto;display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none}.hud div{background:#17212bcb;padding:8px 12px;border-radius:8px;font-size:12px}.hud strong{font-size:14px;color:#f7d6a6}.status{position:absolute;bottom:13px;left:13px;right:13px;background:#15202bdc;padding:8px 12px;border-radius:8px;font-size:12px;pointer-events:none}.viewbuttons{padding:10px;display:flex;flex-wrap:wrap;gap:6px;border-top:1px solid var(--line)}.viewbuttons button{flex:1;white-space:nowrap}.player{padding:14px;border-top:1px solid var(--line)}.timeline{display:flex;align-items:center;gap:12px;margin-bottom:10px}.timeline input{flex:1;min-width:0;accent-color:var(--accent)}.timeline output{font-variant-numeric:tabular-nums;min-width:95px;color:var(--accent);text-align:right;font-size:12px}.transport{display:flex;flex-wrap:wrap;gap:6px}.transport button{flex:1;white-space:nowrap}.side{display:flex;flex-direction:column;gap:12px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}.panel h2{font-size:13px;color:var(--muted);letter-spacing:.8px;margin:0 0 10px}.row{display:flex;gap:8px;align-items:center}.row>*{flex:1}.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.actions button{text-align:left;font-size:13px;line-height:1.3;min-height:45px}.actions button.wide{grid-column:1/-1}.details{color:var(--muted);font-size:12px;line-height:1.6;margin:10px 0 0}.switches{display:flex;flex-direction:column;gap:10px}.switches label{display:flex;align-items:center;justify-content:space-between;min-height:27px;font-size:13px}.switches input{width:20px;height:20px;accent-color:var(--accent)}.legend{font-size:12px;color:var(--muted);line-height:1.65}.err{position:absolute;inset:0;display:grid;place-items:center;padding:30px;background:#171f29;text-align:center;z-index:5}.err[hidden]{display:none}.meter{font-size:12px;line-height:1.7;color:#b5c1cd;margin:10px 0 0;white-space:pre-line}footer{max-width:1440px;margin:0 auto;padding:0 20px 20px;font-size:12px;color:var(--muted)}@media(max-width:800px){header{padding:13px 12px}.layout{display:flex;flex-direction:column;padding:0 10px 12px;gap:10px}.viewport{height:clamp(300px,45vh,480px)}.side{gap:10px}.panel{padding:12px}.transport button{font-size:13px;padding:8px;min-width:55px}.viewbuttons button{padding:6px;font-size:12px}.actions{grid-template-columns:repeat(3,minmax(0,1fr))}.actions button{font-size:12px}.actions button.wide{grid-column:auto}.badge{font-size:10px}.status{font-size:11px}.hud{inset:8px 8px auto}.hud div{padding:6px 8px}}
 </style></head><body>
-<header><div><small>TSUKIKAGE / MOTION LAB</small><h1>月影忍法帖 · 動作研究室</h1></div><span class="badge">V41 · 部署者：Dot-umi</span></header>
+<header><div><small>TSUKIKAGE / MOTION LAB</small><h1>月影忍法帖 · 動作研究室</h1></div><span class="badge">V42 · 部署者：Dot-umi</span></header>
 <main class="layout"><section class="stage"><div class="viewport" id="view"><div class="hud"><div><strong id="name">緋月</strong><br><span id="motion">載入角色中</span></div><div id="marker">骨架預覽</div></div><div class="status" id="status">準備模型與骨架…</div><div class="err" id="err"><div id="errText">正在準備角色模型與動畫，請稍候…</div></div></div>
 <div class="viewbuttons"><button id="front">正面</button><button id="side">側面</button><button id="back">背面</button><button id="angle">斜前</button><button id="zoomout">－</button><button id="zoomin">＋</button></div>
 <div class="player"><div class="timeline"><input id="seek" type="range" min="0" max="1000" value="0" aria-label="播放進度" disabled><output id="time">0.00 / 0.00 s</output></div><div class="transport"><button id="play" class="primary" disabled>暫停</button><button id="prev" disabled>◀ 一格</button><button id="next" disabled>一格 ▶</button><button id="restart" disabled>重播</button><select id="speed" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select></div></div></section>
@@ -5992,7 +5992,14 @@ function pose(t){
    m.handHolder.position.copy(trans?m.v40GripPos:m.v40OriginalGripPos);slot.root.updateMatrixWorld(true);
    if(trans){
     const seq=m.v40WorldFrames[k],x=clamp(p,0,1)*(seq.length-1),i=Math.min(seq.length-2,Math.floor(x)),a=seq[i],b=seq[i+1],q=a&&b?a.clone().slerp(b,x-i):b||a;
-    if(q){m.handHolder.quaternion.copy(motionWorldQ(slot,'RightHand').invert().multiply(q.clone()));slot.root.updateMatrixWorld(true);}
+    if(q){
+     const progress=k==='draw'?p:1-p;
+     const arranged=motionWorldQ(slot,'RightHand').invert().multiply(q.clone());
+     // Virtual accessory: preserve rigid palm attachment while visible.
+     const weight=smooth01(clamp((progress-.32)/.10,0,1));
+     const fixed=m.v42PalmQ.clone().slerp(m.v35GuardHolderQ,smooth01(clamp((progress-.84)/.16,0,1)));
+     m.handHolder.quaternion.copy(arranged.slerp(fixed,weight));slot.root.updateMatrixWorld(true);
+    }
    }
   }
  }
@@ -6040,7 +6047,7 @@ function refresh(){
  $('play').textContent=state.running?'暫停':'播放';
  $('play').setAttribute('aria-pressed',String(state.running));
  for(const id of ['base','trial'])$(id).setAttribute('aria-pressed',String(state.mode===id));
- $('modeDetail').textContent=state.mode==='trial'?'V41：蒼真拔收刀肩肘分段動畫重製；其餘動畫保留。':'上一版：沿用已交付遊戲的動畫片段與地面上抬修正（測試場不模擬戰鬥判定）。';
+ $('modeDetail').textContent=state.mode==='trial'?'V42：蒼真拔收刀肘位、掌心及道具連動更新；其餘動畫保留。':'上一版：沿用已交付遊戲的動畫片段與地面上抬修正（測試場不模擬戰鬥判定）。';
 }
 function switchMode(m){if(!state.ready)return;release();state.mode=m;if(m==='base'&&state.key==='aerialAssassin'){buttons();choose('assassin');return;}if(m==='base'&&state.who==='female'&&state.key==='attack6'){buttons();choose('combo');return;}buttons();seq=define(state.key);duration=durationFor();state.time=Math.min(state.time,duration);refresh();evaluate(state.time)}
 function resize(){
@@ -6252,6 +6259,7 @@ function createMaleTransitionsV38(s){
  const gripLocal=contact.clone().sub(B.RightHand.p).applyQuaternion(B.RightHand.q.clone().invert()).divide(motionBone(s,'RightHand').getWorldScale(new T.Vector3()));
  m.v40OriginalGripPos=origPos.clone();m.v40GripPos=gripLocal.clone();
  const gripQ=B.RightHand.q.clone().invert().multiply(swordBasisQuat(ac.clone().addScaledVector(al,.12).normalize(),palm));
+ m.v42PalmQ=gripQ.clone();
  const finalCenter=G.RightHand.wp.clone().add(gripLocal.clone().multiply(motionBone(s,'RightHand').getWorldScale(new T.Vector3())).applyQuaternion(G.RightHand.wq));
  const beginCenter=I.RightHand.wp.clone().add(gripLocal.clone().multiply(motionBone(s,'RightHand').getWorldScale(new T.Vector3())).applyQuaternion(I.RightHand.wq));
 
@@ -6318,7 +6326,7 @@ function createMaleTransitionsV38(s){
  function captureElevatedArm(){
    motionApplySnapshot(s,I);m.handHolder.position.copy(gripLocal);s.root.updateMatrixWorld(true);
    const aq=m.waistHolder.getWorldQuaternion(new T.Quaternion()),anchor=m.waistHolder.getWorldPosition(new T.Vector3());
-   visualGrip(anchor,aq.clone().multiply(gripQ.clone().invert()),V(-.68,1.82,.10),.94);
+   visualGrip(anchor,aq.clone().multiply(gripQ.clone().invert()),V(-.66,1.52,.22),.94);
    heldUpper=motionPos(s,'RightForeArm').sub(motionPos(s,'RightArm')).normalize();
    heldLower=motionPos(s,'RightHand').sub(motionPos(s,'RightForeArm')).normalize();
    motionApplySnapshot(s,I);s.root.updateMatrixWorld(true);
@@ -6340,13 +6348,13 @@ function createMaleTransitionsV38(s){
   // rendered accessory is attached at the same point as its existing holster.
   const anchor=m.waistHolder.getWorldPosition(new T.Vector3()),aq=m.waistHolder.getWorldQuaternion(new T.Quaternion()),out=m.outwardLocal.clone().applyQuaternion(aq).normalize();
   const seatWQ=aq.clone().multiply(gripQ.clone().invert());
-  const upper=anchor.clone().addScaledVector(out,.36*sc);
-  const frontLow=V(-.30,1.18,.37),sideHigh=V(-.38,1.72,.27);
-  const outside=V(-.43,1.64,.32),forward=V(-.34,1.38,.44);
+  const upper=anchor.clone().addScaledVector(out,.30*sc);
+  const frontLow=V(-.31,1.32,.33),sideHigh=V(-.36,1.68,.29);
+  const outside=V(-.42,1.62,.30),forward=V(-.32,1.33,.43);
   const via=V(-.30,1.08,.40),viaWQ=I.RightHand.wq.clone().slerp(G.RightHand.wq,.72);
   const seatAxis=new T.Vector3(0,1,0).applyQuaternion(aq);
   // A continuous visual orientation trace; no independent animation flip.
-  const sideAxis=V(-.70,-.65,.23).normalize(),frontAxis=V(-.02,-.32,.95).normalize();
+  const sideAxis=V(-.14,-.88,.45).normalize(),frontAxis=V(.67,-.31,.67).normalize();
   const sideVisual=new T.Quaternion().setFromUnitVectors(seatAxis,sideAxis).multiply(aq.clone());
   const frontVisual=new T.Quaternion().setFromUnitVectors(sideAxis,frontAxis).multiply(sideVisual.clone());
   function pathQ(from,to,u){
@@ -6356,7 +6364,7 @@ function createMaleTransitionsV38(s){
    const roll=transport.clone().invert().multiply(to);return rot.multiply(new T.Quaternion().slerp(roll,t)).normalize()
   }
   let center,wq,visual,pole;
-  const frontPole=V(-.38,1.45,.38),highPole=V(-.68,1.82,.10),upperPole=V(-.61,1.72,.15);
+  const frontPole=V(-.42,1.16,.23),highPole=V(-.66,1.52,.22),upperPole=V(-.58,1.48,.22);
   // Digital character's shoulder-forward lift, then an elevated elbow pose.
   // Explicit intermediate pose directions prevent the hand taking a shortcut
   // through the skinned shoulder/torso between authored keys.
@@ -6372,13 +6380,13 @@ function createMaleTransitionsV38(s){
    wq=I.RightHand.wq.clone().slerp(seatWQ,.78+.22*u);visual=aq;pole=highPole.clone();
   }else if(q<.53){
    const u=smooth01((q-.34)/.19);center=anchor.clone().lerp(upper,u);
-   visual=pathQ(aq,sideVisual,.32*smooth01(clamp((q-.46)/.07,0,1)));
+   visual=pathQ(aq,sideVisual,.16*smooth01(clamp((q-.46)/.07,0,1)));
    wq=visual.clone().multiply(gripQ.clone().invert());pole=highPole.clone().lerp(upperPole,u*.2);
   }else if(q<.66){
    const t=clamp((q-.53)/.13,0,1),u=smooth01(t);
-   const edge=V(-.48,1.73,-.13);
+   const edge=V(-.46,1.66,-.10);
    center=t<.50?upper.clone().lerp(edge,smooth01(t/.50)):edge.clone().lerp(outside,smooth01((t-.50)/.50));
-   wq=seatWQ.clone().slerp(viaWQ,u*.62);visual=pathQ(aq,sideVisual,.32+.68*smooth01(clamp(t/.82,0,1)));pole=upperPole.clone();
+   wq=seatWQ.clone().slerp(viaWQ,u*.62);visual=pathQ(aq,sideVisual,.16+.84*smooth01(clamp(t/.82,0,1)));pole=upperPole.clone();
   }else if(q<.82){
    const u=smooth01((q-.66)/.16);center=outside.clone().lerp(forward,u);
    wq=seatWQ.clone().slerp(viaWQ,.62+.38*u);visual=pathQ(sideVisual,frontVisual,u);pole=upperPole.clone().lerp(frontPole,u);
@@ -6399,7 +6407,7 @@ function createMaleTransitionsV38(s){
    // digital elbow onto its reference ray. No bone stretching or direct teleport.
    safeAim(s,'RightArm','RightForeArm',motionPos(s,'RightArm').add(targetDir));
    if(q>=.20&&q<=.34){
-    const arcs=[[.20,V(-.04,.05,.24).normalize()],[.245,V(-.11,.21,.08).normalize()],[.29,V(-.10,.12,-.19).normalize()],[.34,heldLower]];
+    const arcs=[[.20,V(-.04,.17,.19).normalize()],[.245,V(-.08,.23,.05).normalize()],[.29,V(-.07,.15,-.18).normalize()],[.34,heldLower]];
     let i=0;while(i<arcs.length-2&&q>arcs[i+1][0])i++;
     const a=arcs[i],b=arcs[i+1],u=smooth01(clamp((q-a[0])/(b[0]-a[0]),0,1));
     const ray=a[1].clone().applyQuaternion(new T.Quaternion().slerp(new T.Quaternion().setFromUnitVectors(a[1],b[1]),u));
@@ -6409,8 +6417,14 @@ function createMaleTransitionsV38(s){
    s.root.updateMatrixWorld(true);
   }
   if(q<.34){
-   const amount=smooth01(clamp(q/.08,0,1))*(1-smooth01(clamp((q-.22)/.12,0,1)));
-   const hand=motionBone(s,'RightHand');hand.quaternion.slerp(B.RightHand.local.clone(),.88*amount);
+   const direction=motionPos(s,'RightHand').sub(motionPos(s,'RightForeArm')).normalize();
+   // Character-only virtual hand basis. Keep the grasp opening visibly up as
+   // the arm rises. The wrist does not rotate independently of the forearm.
+   const up=Y.clone().addScaledVector(direction,-Y.dot(direction));
+   const hint=up.lengthSq()>.045?up.normalize():Z.clone().addScaledVector(direction,-Z.dot(direction)).normalize();
+   const palmUp=motionBasis(direction,hint).multiply(motionBasis(al,ac).invert()).multiply(B.RightHand.q.clone());
+   const desired=I.RightHand.wq.clone().slerp(palmUp,smooth01(clamp(q/.085,0,1))).slerp(seatWQ,smooth01(clamp((q-.245)/.095,0,1)));
+   orientHand('Right',desired,32);
   }
   s.root.updateMatrixWorld(true);
   sampleVisual=visual.clone();return holderFrame(visual);
@@ -6483,8 +6497,63 @@ function createMaleTransitionsV38(s){
     const k=keys[i];if(Math.abs(k.t-.34)<1e-5)continue;
     motionApplySnapshot(s,k.pose);
     motionSetQ(s,'RightForeArm',new T.Quaternion().setFromAxisAngle(k.lower,values[i]).multiply(base[i].clone()));
-    wristLimit(s,B,'Right',k.hq,60);
+    wristLimit(s,B,'Right',k.hq,k.t<.34?34:55);
     s.root.updateMatrixWorld(true);k.pose=motionReadPose(s);
+   }
+   // For the unarmed approach, orient the virtual hand from a continuous
+   // forearm frame, not a separately slerped world hand. The grasp opening
+   // remains up through the front lift; the later arm bend carries it around.
+   const start=keys.findIndex(k=>Math.abs(k.t-.20)<1e-6),seat=keys.findIndex(k=>Math.abs(k.t-.34)<1e-6);
+   const restRay=B.RightHand.p.clone().sub(B.RightForeArm.p).normalize();
+   const neutral=B.RightHand.local.clone(),seatLocal=keys[seat].pose.RightHand.q.clone();
+   function liftedFrame(k){
+    const up=Y.clone().addScaledVector(k.lower,-Y.dot(k.lower)).normalize();
+    return motionBasis(k.lower,up).multiply(motionBasis(restRay,ac).invert()).multiply(B.RightForeArm.q.clone());
+   }
+   const fq=[];
+   for(let i=1;i<=start;i++)fq[i]=liftedFrame(keys[i]);
+   fq[start]=liftedFrame(keys[start]);
+   for(let i=start+1;i<=seat;i++)fq[i]=new T.Quaternion().setFromUnitVectors(keys[i-1].lower,keys[i].lower).multiply(fq[i-1].clone());
+   const delta=keys[seat].fq.clone().multiply(fq[seat].clone().invert());
+   let angle=2*Math.atan2(new T.Vector3(delta.x,delta.y,delta.z).dot(keys[seat].lower),delta.w);
+   while(angle>Math.PI)angle-=2*Math.PI;while(angle<-Math.PI)angle+=2*Math.PI;
+   for(let i=1;i<seat;i++){
+    const k=keys[i],u=smooth01(clamp((k.t-.20)/.14,0,1));
+    motionApplySnapshot(s,k.pose);
+    let q=fq[i].clone();
+    if(i>start)q=new T.Quaternion().setFromAxisAngle(k.lower,angle*u).multiply(q);
+    motionSetQ(s,'RightForeArm',q);
+    motionBone(s,'RightHand').quaternion.copy(neutral.clone().slerp(seatLocal,u));
+    s.root.updateMatrixWorld(true);k.pose=motionReadPose(s);
+   }
+   // Align the visible virtual grip to the current digital forearm ray.
+   // The axis is constrained toward the palm plane rather than forcing the
+   // wrist through a large independent rotation to match a prop-only track.
+   let prevAxis=null;
+   const rayLocal=restRay.clone().applyQuaternion(B.RightForeArm.q.clone().invert());
+   for(let i=seat+1;i<keys.length-1;i++){
+    const k=keys[i],fore=k.lower,desired=k.v.clone();
+    const axis=new T.Vector3(0,1,0).applyQuaternion(desired);
+    let projected=axis.clone().addScaledVector(fore,-axis.dot(fore));
+    if(projected.lengthSq()<.035&&prevAxis)projected=prevAxis.clone().addScaledVector(fore,-prevAxis.dot(fore));
+    if(projected.lengthSq()<.0001)projected=Z.clone().addScaledVector(fore,-Z.dot(fore));
+    projected.normalize();
+    const w=smooth01(clamp((k.t-.34)/.12,0,1))*(1-.34*smooth01(clamp((k.t-.84)/.16,0,1)));
+    const adjust=new T.Quaternion().slerp(new T.Quaternion().setFromUnitVectors(axis,projected),w*.88);
+    const corrected=adjust.multiply(desired).slerp(guardVisual,smooth01(clamp((k.t-.78)/.16,0,1)));prevAxis=new T.Vector3(0,1,0).applyQuaternion(corrected);
+    const handTarget=corrected.clone().multiply(gripQ.clone().invert());
+    const foreTarget=handTarget.clone().multiply(neutral.clone().invert());
+    const current=rayLocal.clone().applyQuaternion(foreTarget);
+    const foreAligned=new T.Quaternion().setFromUnitVectors(current,fore).multiply(foreTarget);
+    motionApplySnapshot(s,k.pose);
+    // The approved guard is approached smoothly at the end.
+    const settle=smooth01(clamp((k.t-.93)/.07,0,1));
+    const gFore=G.RightForeArm.wq.clone();
+    const gDir=rayLocal.clone().applyQuaternion(gFore);
+    const gAligned=new T.Quaternion().setFromUnitVectors(gDir,fore).multiply(gFore);
+    motionSetQ(s,'RightForeArm',foreAligned.slerp(gAligned,settle));
+    wristLimit(s,B,'Right',handTarget.clone().slerp(G.RightHand.wq,settle),38);
+    s.root.updateMatrixWorld(true);k.pose=motionReadPose(s);k.v=motionWorldQ(s,'RightHand').multiply(gripQ.clone());
    }
   }
   return p=>{
@@ -6512,11 +6581,11 @@ function createMaleTransitionsV38(s){
   };
  }
 
- const tran=keySampler([0,.10,.16,.20,.245,.29,.34,.43,.53,.595,.66,.74,.82,.90,1],transfer,true);
+ const tran=keySampler([0,.10,.16,.20,.245,.29,.34,.43,.53,.595,.66,.74,.82,.90,.95,1],transfer,true);
  function remap(p,points){let i=0;while(i<points.length-2&&p>points[i+1][0])i++;const a=points[i],b=points[i+1];return a[1]+(b[1]-a[1])*clamp((p-a[0])/(b[0]-a[0]),0,1);}
- const timing=[[0,0],[.32,.34],[.52,.53],[.64,.595],[.79,.66],[.89,.82],[1,1]];
- const draw=bake('draw','male_visual_draw_v41',1.50,180,p=>tran(remap(p,timing)));
- const sheath=bake('sheath','male_visual_sheath_v41',1.65,198,p=>tran(remap(1-p,timing)));
+ const timing=[[0,0],[.32,.34],[.50,.53],[.62,.595],[.75,.66],[.84,.82],[.91,.90],[.96,.95],[1,1]];
+ const draw=bake('draw','male_visual_draw_v42',1.50,180,p=>tran(remap(p,timing)));
+ const sheath=bake('sheath','male_visual_sheath_v42',1.65,198,p=>tran(remap(1-p,timing)));
  const blk=keySampler([0,.12,.23,.53,.62,.71,.77,.88,1],block,false);
  const blockClip=bake('blockPose','male_visual_block_v39',1.22,122,blk);
  m.v38HolderFrames=framesByKey;m.v40WorldFrames=worldByKey;m.handHolder.quaternion.copy(originalQ);m.handHolder.position.copy(origPos);
