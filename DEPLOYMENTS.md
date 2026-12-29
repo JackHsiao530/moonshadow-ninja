@@ -21,6 +21,7 @@
 | V44 | Dot-umi | 2026-12-29 12:20（已核對） | [PR #24 / 651da40](https://github.com/JackHsiao530/moonshadow-ninja/commit/651da40c12b24de9f5df0603cd13c168907de623) | 蒼真兩組試修動畫補道具抽離視覺段落 | 兩組各 121 個 CPU 取樣無嚴重拉伸，右前臂及手部對軀幹／頭部非相鄰三角面無交叉，可見道具包絡射線無人物交點。維持 V43 肩腋網格局部邊長統計，其他 41 組 clip hash 相同。公開 HTML SHA256 與驗證檔一致；Jack 確認拔收刀動作接近定稿，剩肩腋局部凸起。 |
 | V45 | Dot-umi | 2026-12-29 12:50（已核對） | [PR #25 / b6c1956](https://github.com/JackHsiao530/moonshadow-ninja/commit/b6c1956a8961691bed18a6895cf8abacf70914b9) | 蒼真拔刀／收刀／持刀守勢肩腋局部權重與姿態修正形狀 | 三組各 121 個 CPU 取樣；全數 43 組骨架 clip hash 相同，實測道具及手部位置未改，局部肩腋變形改善。公開 HTML 與驗證檔一致；Jack 實測仍有腋下凸起與三角肌縮小。 |
 | V46 | Dot-umi | 2026-12-29 13:30（合併） | [PR #26 / 232f156](https://github.com/JackHsiao530/moonshadow-ninja/pull/26) | 蒼真雙側上臂內側接縫蒙皮修正；拔刀、收刀、守勢、吊掛、吊掛移動 | 605 個 CPU 網格取樣無嚴重拉伸；43 組骨架 clip hash 相同，手部、軀幹與道具位置完全一致。13:40 確認網頁上線；實際 WebGL／手機播放待驗收。 |
-| V47 | Dot-umi | 待部署（2026-12-29） | dot/v47-male-three-combo（基於 232f156） | 蒼真 2.68 秒連續三段演出、跨步重心轉移、騰空抬膝雙手握持及低馬步落地 | 161 個 CPU 網格取樣無嚴重拉伸；其餘 40 組骨架 clip hash 相同；保留 V46 其他動作及前版比較。待 Jack 合併、Pages 與實際 WebGL／手機驗收。 |
+| V47 | Dot-umi | 2026-12-29 15:38（合併） | [PR #27 / 0204bbe](https://github.com/JackHsiao530/moonshadow-ninja/pull/27) | 蒼真 2.68 秒連續三段演出、跨步重心轉移、騰空抬膝雙手握持及低馬步落地 | 161 個 CPU 網格取樣無嚴重拉伸；其餘 40 組骨架 clip hash 相同；保留 V46 其他動作及前版比較。[Actions 成功](https://github.com/JackHsiao530/moonshadow-ninja/actions/runs/52474453730)，15:49 已確認公開 HTML 一致；Jack 播放回報肘反折、舉刀穿頭及左手收勢扭曲。 |
+| V48 | Dot-umi | 待部署（2026-12-29） | dot/v48-male-elbow-hinge（基於 0204bbe） | 蒼真三連擊人體屈肘面、前臂旋轉、手腕限制及第三擊避頭／收勢 | 161 個 CPU 取樣雙肘正向屈曲、雙手及臂部對頭部三角面無交叉、第三擊雙手互相無交叉；無嚴重網格拉伸；21 個代表影格道具包絡未見人物交點。其餘 40 組 clip 與三連擊非手臂 tracks 相同；仍待 Jack 實際 WebGL／手機驗收。 |
 
 後續更新請記錄版本、部署者、時間、commit/PR 與實際部署狀態。
