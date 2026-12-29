@@ -1,8 +1,8 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>月影忍法帖 · 動作研究室 V39｜Dot-umi</title>
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>月影忍法帖 · 動作研究室 V40｜Dot-umi</title>
 <style>
 :root{color-scheme:dark;--bg:#10151c;--panel:#1a222c;--line:#35414d;--muted:#a8b5c3;--accent:#f4c986;--text:#edf1f4}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,"PingFang TC","Noto Sans TC",sans-serif}button,select,input{font:inherit}button,select{color:var(--text);background:#26313e;border:1px solid var(--line);border-radius:8px;min-height:44px;padding:9px 12px;cursor:pointer}button[aria-pressed=true],button.primary{background:var(--accent);color:#241e17;border-color:var(--accent);font-weight:700}button:disabled{opacity:.45;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #ffe2a9;outline-offset:2px}header{max-width:1440px;margin:auto;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px}header h1{font-size:20px;margin:1px 0;letter-spacing:1px}header small{color:var(--muted)}.badge{font-size:12px;color:var(--accent);border:1px solid #796344;border-radius:20px;padding:6px 10px;white-space:nowrap}.layout{display:grid;grid-template-columns:minmax(0,1fr) 338px;max-width:1440px;margin:auto;gap:14px;padding:0 20px 20px}.stage{min-width:0;background:#1a222c;border:1px solid var(--line);border-radius:14px;overflow:hidden}.viewport{position:relative;height:clamp(320px,64vh,680px);background:#252f39;touch-action:none}.viewport canvas{display:block;width:100%;height:100%;touch-action:none}.hud{position:absolute;inset:12px 12px auto;display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none}.hud div{background:#17212bcb;padding:8px 12px;border-radius:8px;font-size:12px}.hud strong{font-size:14px;color:#f7d6a6}.status{position:absolute;bottom:13px;left:13px;right:13px;background:#15202bdc;padding:8px 12px;border-radius:8px;font-size:12px;pointer-events:none}.viewbuttons{padding:10px;display:flex;flex-wrap:wrap;gap:6px;border-top:1px solid var(--line)}.viewbuttons button{flex:1;white-space:nowrap}.player{padding:14px;border-top:1px solid var(--line)}.timeline{display:flex;align-items:center;gap:12px;margin-bottom:10px}.timeline input{flex:1;min-width:0;accent-color:var(--accent)}.timeline output{font-variant-numeric:tabular-nums;min-width:95px;color:var(--accent);text-align:right;font-size:12px}.transport{display:flex;flex-wrap:wrap;gap:6px}.transport button{flex:1;white-space:nowrap}.side{display:flex;flex-direction:column;gap:12px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}.panel h2{font-size:13px;color:var(--muted);letter-spacing:.8px;margin:0 0 10px}.row{display:flex;gap:8px;align-items:center}.row>*{flex:1}.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.actions button{text-align:left;font-size:13px;line-height:1.3;min-height:45px}.actions button.wide{grid-column:1/-1}.details{color:var(--muted);font-size:12px;line-height:1.6;margin:10px 0 0}.switches{display:flex;flex-direction:column;gap:10px}.switches label{display:flex;align-items:center;justify-content:space-between;min-height:27px;font-size:13px}.switches input{width:20px;height:20px;accent-color:var(--accent)}.legend{font-size:12px;color:var(--muted);line-height:1.65}.err{position:absolute;inset:0;display:grid;place-items:center;padding:30px;background:#171f29;text-align:center;z-index:5}.err[hidden]{display:none}.meter{font-size:12px;line-height:1.7;color:#b5c1cd;margin:10px 0 0;white-space:pre-line}footer{max-width:1440px;margin:0 auto;padding:0 20px 20px;font-size:12px;color:var(--muted)}@media(max-width:800px){header{padding:13px 12px}.layout{display:flex;flex-direction:column;padding:0 10px 12px;gap:10px}.viewport{height:clamp(300px,45vh,480px)}.side{gap:10px}.panel{padding:12px}.transport button{font-size:13px;padding:8px;min-width:55px}.viewbuttons button{padding:6px;font-size:12px}.actions{grid-template-columns:repeat(3,minmax(0,1fr))}.actions button{font-size:12px}.actions button.wide{grid-column:auto}.badge{font-size:10px}.status{font-size:11px}.hud{inset:8px 8px auto}.hud div{padding:6px 8px}}
 </style></head><body>
-<header><div><small>TSUKIKAGE / MOTION LAB</small><h1>月影忍法帖 · 動作研究室</h1></div><span class="badge">V39 · 部署者：Dot-umi</span></header>
+<header><div><small>TSUKIKAGE / MOTION LAB</small><h1>月影忍法帖 · 動作研究室</h1></div><span class="badge">V40 · 部署者：Dot-umi</span></header>
 <main class="layout"><section class="stage"><div class="viewport" id="view"><div class="hud"><div><strong id="name">緋月</strong><br><span id="motion">載入角色中</span></div><div id="marker">骨架預覽</div></div><div class="status" id="status">準備模型與骨架…</div><div class="err" id="err"><div id="errText">正在準備角色模型與動畫，請稍候…</div></div></div>
 <div class="viewbuttons"><button id="front">正面</button><button id="side">側面</button><button id="back">背面</button><button id="angle">斜前</button><button id="zoomout">－</button><button id="zoomin">＋</button></div>
 <div class="player"><div class="timeline"><input id="seek" type="range" min="0" max="1000" value="0" aria-label="播放進度" disabled><output id="time">0.00 / 0.00 s</output></div><div class="transport"><button id="play" class="primary" disabled>暫停</button><button id="prev" disabled>◀ 一格</button><button id="next" disabled>一格 ▶</button><button id="restart" disabled>重播</button><select id="speed" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select></div></div></section>
@@ -5937,7 +5937,7 @@ function pose(t){
  }
  if(['guardPose','blockPose','assassin','aerialAssassin'].includes(k)||seg.stage)arm=1;
  if(k==='draw')arm=state.mode==='trial'?(p>(slot.dual?.20:.30)?1:0):smoother01(p);
- if(k==='sheath')arm=state.mode==='trial'?(p<(slot.dual?.82:.75)?1:0):1-smoother01(p);
+ if(k==='sheath')arm=state.mode==='trial'?(p<(slot.dual?.82:.80)?1:0):1-smoother01(p);
  if(['crouchIdle','crouchWalk','rollPose'].includes(k)&&$('armedPreview').checked)arm=1;
  if(k==='jump')air=state.mode==='trial'?.66*Math.sin(Math.PI*clamp((p-.20)/.65,0,1)):.8*Math.sin(Math.PI*p);
  if(k==='rollPose'){
@@ -5986,7 +5986,23 @@ function pose(t){
  else if((seg.stage||k==='jump'||k==='doubleJump'||k==='aerialAssassin')&&before<-.008)correction=clamp(.022-before,0,airBody?.45:.15);
  
  slot.root.position.y+=correction;slot.root.updateMatrixWorld(true);
+ if(!slot.dual){
+  const m=slot.weaponMounts[0],trans=state.mode==='trial'&&(k==='draw'||k==='sheath')&&m?.v40GripPos;
+  if(m?.v40OriginalGripPos){
+   m.handHolder.position.copy(trans?m.v40GripPos:m.v40OriginalGripPos);slot.root.updateMatrixWorld(true);
+   if(trans){
+    const seq=m.v40WorldFrames[k],x=clamp(p,0,1)*(seq.length-1),i=Math.min(seq.length-2,Math.floor(x)),a=seq[i],b=seq[i+1],q=a&&b?a.clone().slerp(b,x-i):b||a;
+    if(q){m.handHolder.quaternion.copy(motionWorldQ(slot,'RightHand').invert().multiply(q.clone()));slot.root.updateMatrixWorld(true);}
+   }
+  }
+ }
  setWeaponAmount(slot,arm);updateWeaponVisual(slot);
+ if(!slot.dual&&state.mode==='trial'&&(k==='draw'||k==='sheath')&&arm>.999){
+  const m=slot.weaponMounts[0],elapsed=k==='draw'?p-.30:.80-p;
+  const u=smooth01(clamp(elapsed/.040,0,1));
+  if(u<1){const from=m.waistHolder.getWorldPosition(new T.Vector3()),to=m.handHolder.getWorldPosition(new T.Vector3()),desired=from.lerp(to,u);m.group.position.copy(m.handHolder.worldToLocal(desired));slot.root.updateMatrixWorld(true);}
+ }
+
  if(rollV2&&slot.dual){
   // The back-mounted props are part of the roll's silhouette. Prevent their
   // actual geometry, not a loose bounding box, from dipping below the floor.
@@ -6024,7 +6040,7 @@ function refresh(){
  $('play').textContent=state.running?'暫停':'播放';
  $('play').setAttribute('aria-pressed',String(state.running));
  for(const id of ['base','trial'])$(id).setAttribute('aria-pressed',String(state.mode===id));
- $('modeDetail').textContent=state.mode==='trial'?'V39：蒼真直刀外觀與拔收刀演出更新；其餘動畫保留。':'上一版：沿用已交付遊戲的動畫片段與地面上抬修正（測試場不模擬戰鬥判定）。';
+ $('modeDetail').textContent=state.mode==='trial'?'V40：蒼真拔收刀握柄與轉向連續性更新；其餘動畫保留。':'上一版：沿用已交付遊戲的動畫片段與地面上抬修正（測試場不模擬戰鬥判定）。';
 }
 function switchMode(m){if(!state.ready)return;release();state.mode=m;if(m==='base'&&state.key==='aerialAssassin'){buttons();choose('assassin');return;}if(m==='base'&&state.who==='female'&&state.key==='attack6'){buttons();choose('combo');return;}buttons();seq=define(state.key);duration=durationFor();state.time=Math.min(state.time,duration);refresh();evaluate(state.time)}
 function resize(){
@@ -6226,7 +6242,21 @@ function createMaleTransitionsV38(s){
  const idleCenter=m.handHolder.getWorldPosition(new T.Vector3());
  motionApplySnapshot(s,G);m.handHolder.quaternion.copy(guardQ);s.root.updateMatrixWorld(true);
  const guardCenter=m.handHolder.getWorldPosition(new T.Vector3()),guardVisual=m.handHolder.getWorldQuaternion(new T.Quaternion());
- const framesByKey={};
+ const framesByKey={},worldByKey={};
+ const origPos=m.handHolder.position.clone();
+ const hp=B.RightHand.p,kn=B.RightHandIndex1.p.clone().add(B.RightHandPinky1.p).multiplyScalar(.5);
+ const al=kn.clone().sub(hp).normalize(),ac=B.RightHandIndex1.p.clone().sub(B.RightHandPinky1.p).normalize();
+ const palm=al.clone().cross(ac).normalize();if(palm.y>0)palm.negate();
+ const contact=hp.clone().lerp(kn,.82).addScaledVector(palm,.016*sc);
+ motionApplySnapshot(s,I);s.root.updateMatrixWorld(true);
+ const gripLocal=contact.clone().sub(B.RightHand.p).applyQuaternion(B.RightHand.q.clone().invert()).divide(motionBone(s,'RightHand').getWorldScale(new T.Vector3()));
+ m.v40OriginalGripPos=origPos.clone();m.v40GripPos=gripLocal.clone();
+ const gripQ=B.RightHand.q.clone().invert().multiply(swordBasisQuat(ac.clone().addScaledVector(al,.12).normalize(),palm));
+ const finalCenter=G.RightHand.wp.clone().add(gripLocal.clone().multiply(motionBone(s,'RightHand').getWorldScale(new T.Vector3())).applyQuaternion(G.RightHand.wq));
+ const beginCenter=I.RightHand.wp.clone().add(gripLocal.clone().multiply(motionBone(s,'RightHand').getWorldScale(new T.Vector3())).applyQuaternion(I.RightHand.wq));
+
+ let sampleVisual=null;
+
  function blend(a,b,t){const p={};for(const n of Object.keys(a))p[n]={q:a[n].q.clone().slerp(b[n].q,t),p:a[n].p.clone().lerp(b[n].p,t)};return p}
  function orientHand(side,desired,maxWrist=45){
   const mid=side+'ForeArm',end=side+'Hand',axis=motionPos(s,end).sub(motionPos(s,mid)).normalize();
@@ -6246,6 +6276,28 @@ function createMaleTransitionsV38(s){
   }
   motionGrip(s,B,'Right',grip);
  }
+ function visualGrip(center,wq,pole,grip){
+  const ws=motionBone(s,'RightHand').getWorldScale(new T.Vector3()),offset=gripLocal.clone().multiply(ws);
+  let target=center.clone().sub(offset.clone().applyQuaternion(wq));
+  for(let pass=0;pass<5;pass++){
+   motionLimbSafe(s,B,'RightArm','RightForeArm','RightHand',target,pole,.12,2.62);
+   const end=motionBone(s,'RightHand'),fore=motionBone(s,'RightForeArm');
+   const axis=motionPos(s,'RightHand').sub(motionPos(s,'RightForeArm')).normalize();
+   const rest=motionWorldQ(s,'RightForeArm').multiply(B.RightHand.local.clone());
+   const delta=wq.clone().multiply(rest.clone().invert());if(delta.w<0)delta.set(-delta.x,-delta.y,-delta.z,-delta.w);
+   const twist=clamp(2*Math.atan2(new T.Vector3(delta.x,delta.y,delta.z).dot(axis),delta.w),-1.65,1.65);
+   motionSetQ(s,'RightForeArm',new T.Quaternion().setFromAxisAngle(axis,twist).multiply(motionWorldQ(s,'RightForeArm')));
+   wristLimit(s,B,'Right',wq,60);
+   s.root.updateMatrixWorld(true);
+   const actual=m.handHolder.getWorldPosition(new T.Vector3());target.add(center.clone().sub(actual).multiplyScalar(.8));
+  }
+  motionGrip(s,B,'Right',grip);
+  const thumb1=motionBone(s,'RightHandThumb1'),thumb2=motionBone(s,'RightHandThumb2');
+  const tp=motionPos(s,'RightHandThumb1'),cur=motionPos(s,'RightHandThumb2').sub(tp).normalize();
+  const targetThumb=center.clone().sub(tp).normalize();
+  const turn=new T.Quaternion().setFromUnitVectors(cur,targetThumb),lim=clamp((grip-.40)/.54,0,1);
+  motionSetQ(s,'RightHandThumb1',new T.Quaternion().slerp(turn,Math.min(.48,lim*.48)).multiply(motionWorldQ(s,'RightHandThumb1')));
+ }
  function holderFrame(visual){return motionWorldQ(s,'RightHand').invert().multiply(visual).normalize()}
  function guardOrIdle(snapshot,mq){motionApplySnapshot(s,snapshot);return mq.clone()}
  function stableLowerBody(progress){
@@ -6263,8 +6315,9 @@ function createMaleTransitionsV38(s){
   s.root.updateMatrixWorld(true);
  }
  function transfer(q){
-  if(q<=.00001)return guardOrIdle(I,originalQ);
-  if(q>=.99999)return guardOrIdle(G,guardQ);
+  m.handHolder.position.copy(gripLocal);
+  if(q<=.00001){sampleVisual=null;return guardOrIdle(I,originalQ);}
+  if(q>=.99999){sampleVisual=guardVisual.clone();const h=guardOrIdle(G,guardQ);motionGrip(s,B,'Right',.92);s.root.updateMatrixWorld(true);return h;}
   stableLowerBody(q);
   // Left arm follows the approved relaxed idle / guard snapshots, with
   // no intermediate hip-braced pose or independent twist.
@@ -6276,19 +6329,27 @@ function createMaleTransitionsV38(s){
   // Use visual holder positions, independently from body rotation. The existing
   // rendered accessory is attached at the same point as its existing holster.
   const anchor=m.waistHolder.getWorldPosition(new T.Vector3()),aq=m.waistHolder.getWorldQuaternion(new T.Quaternion()),out=m.outwardLocal.clone().applyQuaternion(aq).normalize();
-  const seatWQ=aq.clone().multiply(originalQ.clone().invert());
+  const seatWQ=aq.clone().multiply(gripQ.clone().invert());
   const upper=anchor.clone().addScaledVector(out,.20*sc);
   const frontLow=V(-.37,1.02,.29),sideHigh=V(-.43,1.34,.23);
-  const outside=V(-.475,1.48,.30),forward=V(-.34,1.27,.44);
+  const outside=V(-.495,1.46,.31),forward=V(-.36,1.27,.46);
   const via=V(-.30,1.08,.40),viaWQ=I.RightHand.wq.clone().slerp(G.RightHand.wq,.72);
-  const sideVisual=swordBasisQuat(V(-.74,-.18,.65).normalize(),Y);
-  const frontVisual=swordBasisQuat(V(-.04,.15,1).normalize(),Y);
+  const seatAxis=new T.Vector3(0,1,0).applyQuaternion(aq);
+  const sideAxis=V(-.52,-.82,.24).normalize(),frontAxis=V(-.04,-.36,.93).normalize();
+  const sideVisual=new T.Quaternion().setFromUnitVectors(seatAxis,sideAxis).multiply(aq.clone());
+  const frontVisual=new T.Quaternion().setFromUnitVectors(sideAxis,frontAxis).multiply(sideVisual.clone());
+  function pathQ(from,to,u){
+   const a=new T.Vector3(0,1,0).applyQuaternion(from),b=new T.Vector3(0,1,0).applyQuaternion(to);
+   const swing=new T.Quaternion().setFromUnitVectors(a,b),transport=swing.clone().multiply(from.clone());
+   const t=smooth01(u),rot=new T.Quaternion().slerp(swing,t).multiply(from.clone());
+   const roll=transport.clone().invert().multiply(to);return rot.multiply(new T.Quaternion().slerp(roll,t)).normalize()
+  }
   let center,wq,visual;
   // Three separate visible key poses around the outside of the silhouette:
   // the unarmed approach moves forward, then upward and around the shoulder.
   // The accessory only changes parent at the authored matching anchor pose.
   if(q<.075){
-   const u=smooth01(q/.075);center=idleCenter.clone().lerp(frontLow,u);
+   const u=smooth01(q/.075);center=beginCenter.clone().lerp(frontLow,u);
    wq=I.RightHand.wq.clone().slerp(viaWQ,.3*u);visual=aq;
   }else if(q<.145){
    const u=smooth01((q-.075)/.070);center=frontLow.clone().lerp(sideHigh,u);
@@ -6299,19 +6360,24 @@ function createMaleTransitionsV38(s){
   }else if(q<.44){
    const u=smooth01((q-.20)/.24);center=anchor.clone().lerp(upper,u);wq=seatWQ;visual=aq;
   }else if(q<.55){
-   const u=smooth01((q-.44)/.11);center=upper.clone().lerp(outside,u);
-   wq=seatWQ.clone().slerp(viaWQ,.57*u);visual=aq.clone().slerp(sideVisual,u);
+   const t=clamp((q-.44)/.11,0,1),u=smooth01(t);
+   const edge=V(-.515,1.60,-.15);
+   center=t<.55?upper.clone().lerp(edge,smooth01(t/.55)):edge.clone().lerp(outside,smooth01((t-.55)/.45));
+   wq=seatWQ.clone().slerp(viaWQ,.57*u);visual=pathQ(aq,sideVisual,smooth01(clamp(t/.78,0,1)));
   }else if(q<.65){
    const u=smooth01((q-.55)/.10);center=outside.clone().lerp(forward,u);
-   wq=seatWQ.clone().slerp(viaWQ,.57+.43*u);visual=sideVisual.clone().slerp(frontVisual,u);
+   wq=seatWQ.clone().slerp(viaWQ,.57+.43*u);visual=pathQ(sideVisual,frontVisual,u);
   }else if(q<.80){
-   const u=smooth01((q-.65)/.15);center=forward.clone().lerp(via,u);wq=viaWQ.clone().slerp(G.RightHand.wq,.65*u);visual=frontVisual.clone().slerp(guardVisual,u);
+   const u=smooth01((q-.65)/.15);center=forward.clone().lerp(via,u);wq=viaWQ.clone().slerp(G.RightHand.wq,.65*u);visual=pathQ(frontVisual,guardVisual,u);
   }else{
-   const u=smooth01((q-.80)/.20);center=via.clone().lerp(guardCenter,u);wq=viaWQ.clone().slerp(G.RightHand.wq,.65+.35*u);visual=guardVisual;
+   const u=smooth01((q-.80)/.20);center=via.clone().lerp(finalCenter,u);wq=viaWQ.clone().slerp(G.RightHand.wq,.65+.35*u);visual=guardVisual;
   }
   const pole=V(-.52,1.12+.30*Math.sin(Math.PI*clamp(q/.90,0,1)),-.08+.22*smooth01(q));
-  rightToGrip(center,wq,pole,.22+.56*smooth01(q/.18));
-  s.root.updateMatrixWorld(true);return holderFrame(visual);
+  if(q>=.10)wq.slerp(visual.clone().multiply(gripQ.clone().invert()),smooth01(clamp((q-.10)/.10,0,1)));
+  if(q>.82)wq.slerp(G.RightHand.wq,smooth01((q-.82)/.18));
+  visualGrip(center,wq,pole,.22+.72*smooth01(q/.18));
+  s.root.updateMatrixWorld(true);
+  sampleVisual=visual.clone();return holderFrame(visual);
  }
  function palmBasis(side,along,normal){
   const bAlong=B[side+'HandMiddle1'].p.clone().sub(B[side+'Hand'].p).normalize();
@@ -6320,6 +6386,7 @@ function createMaleTransitionsV38(s){
   return motionBasis(along,normal).multiply(motionBasis(bAlong,bPalm).invert()).multiply(B[side+'Hand'].q.clone());
  }
  function block(p){
+  m.handHolder.position.copy(origPos);
   const u=smooth01(clamp(p/.23,0,1))*(1-smooth01(clamp((p-.77)/.23,0,1)));
   if(u<.000001)return guardOrIdle(G,guardQ);
   const impact=Math.sin(Math.PI*clamp((p-.53)/.18,0,1));
@@ -6350,13 +6417,13 @@ function createMaleTransitionsV38(s){
   s.root.updateMatrixWorld(true);return holderFrame(visual);
  }
  function bake(key,name,dur,N,fn){
-  const frames=[],span=[];for(let i=0;i<=N;i++){const p=i/N,h=fn(p);frames.push({t:p,pose:motionReadPose(s)});span.push(h)}
-  framesByKey[key]=span;return motionBakeFrames(s,name,dur,frames);
+  const frames=[],span=[],world=[];for(let i=0;i<=N;i++){const p=i/N,h=fn(p);frames.push({t:p,pose:motionReadPose(s)});span.push(h);world.push(sampleVisual?.clone()||null)}
+  framesByKey[key]=span;worldByKey[key]=world;return motionBakeFrames(s,name,dur,frames);
  }
  // Solve a controlled sequence of key poses once, then interpolate local
  // rotations; avoids sudden IK plane selection changes between display frames.
  function keySampler(values,fn,lower){
-  const keys=values.map(t=>{const h=fn(t);return {t,pose:motionReadPose(s),h};});
+  const keys=values.map(t=>{const h=fn(t);return {t,pose:motionReadPose(s),h,v:sampleVisual?.clone()||null};});
   return p=>{
    let j=0;while(j<keys.length-2&&p>keys[j+1].t)j++;
    const a=keys[j],b=keys[j+1],u=clamp((p-a.t)/(b.t-a.t),0,1),f=smooth01(u);
@@ -6366,15 +6433,29 @@ function createMaleTransitionsV38(s){
     for(const n of Object.keys(pose))if(/(Arm|ForeArm|Hand|Shoulder)/.test(n))motionBone(s,n).quaternion.copy(pose[n].q);
     s.root.updateMatrixWorld(true);
    }else motionApplySnapshot(s,blend(a.pose,b.pose,f));
-   return a.h.clone().slerp(b.h,f);
+   sampleVisual=a.v&&b.v?a.v.clone().slerp(b.v,f):b.v?.clone()||a.v?.clone()||null;return a.h.clone().slerp(b.h,f);
   };
  }
- const tran=keySampler([0,.075,.145,.20,.31,.44,.55,.65,.80,1],transfer,true);
+ const transitionSample=keySampler([0,.075,.145,.20,.31,.44,.50,.55,.65,.80,.90,1],transfer,true);
+ const tran=p=>{
+  const h=transitionSample(p);
+  // Limit a compressed forearm silhouette while the unarmed arm approaches
+  // or leaves the accessory. Interpolate the authored bones rather than
+  // repeatedly solving an unstable twist plane at preview time.
+  if(p>0&&p<.20){
+   const upper=motionPos(s,'RightForeArm').sub(motionPos(s,'RightArm')).normalize();
+   const lower=motionPos(s,'RightHand').sub(motionPos(s,'RightForeArm')).normalize();
+   const angle=upper.angleTo(lower),limit=145*rad;
+   if(angle>limit){const axis=lower.clone().cross(upper).normalize();motionSetQ(s,'RightForeArm',new T.Quaternion().setFromAxisAngle(axis,angle-limit).multiply(motionWorldQ(s,'RightForeArm')));s.root.updateMatrixWorld(true);}
+  }
+  return h;
+ };
  const blk=keySampler([0,.12,.23,.53,.62,.71,.77,.88,1],block,false);
- const draw=bake('draw','male_visual_draw_v39',.90,90,p=>tran(p<=.30?p*.20/.30:.20+.80*(p-.30)/.70));
- const sheath=bake('sheath','male_visual_sheath_v39',1.36,136,p=>tran(p<=.75?1-.80*p/.75:.20*(1-(p-.75)/.25)));
+ function remap(p,points){let i=0;while(i<points.length-2&&p>points[i+1][0])i++;const a=points[i],b=points[i+1];return a[1]+(b[1]-a[1])*clamp((p-a[0])/(b[0]-a[0]),0,1);}
+ const draw=bake('draw','male_visual_draw_v40',.90,108,p=>tran(remap(p,[[0,0],[.30,.20],[.44,.44],[.70,.65],[1,1]])));
+ const sheath=bake('sheath','male_visual_sheath_v40',1.36,163,p=>tran(remap(p,[[0,1],[.29,.65],[.61,.44],[.80,.20],[1,0]])));
  const blockClip=bake('blockPose','male_visual_block_v39',1.22,122,blk);
- m.v38HolderFrames=framesByKey;m.handHolder.quaternion.copy(originalQ);
+ m.v38HolderFrames=framesByKey;m.v40WorldFrames=worldByKey;m.handHolder.quaternion.copy(originalQ);m.handHolder.position.copy(origPos);
  return {drawFull:draw,sheathFull:sheath,blockPose:blockClip};
 }
 function sampleMaleVisualHolderV38(m,k,p,trial){
