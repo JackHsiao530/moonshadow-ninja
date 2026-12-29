@@ -22,6 +22,7 @@
 | V45 | Dot-umi | 2026-12-29 12:50（已核對） | [PR #25 / b6c1956](https://github.com/JackHsiao530/moonshadow-ninja/commit/b6c1956a8961691bed18a6895cf8abacf70914b9) | 蒼真拔刀／收刀／持刀守勢肩腋局部權重與姿態修正形狀 | 三組各 121 個 CPU 取樣；全數 43 組骨架 clip hash 相同，實測道具及手部位置未改，局部肩腋變形改善。公開 HTML 與驗證檔一致；Jack 實測仍有腋下凸起與三角肌縮小。 |
 | V46 | Dot-umi | 2026-12-29 13:30（合併） | [PR #26 / 232f156](https://github.com/JackHsiao530/moonshadow-ninja/pull/26) | 蒼真雙側上臂內側接縫蒙皮修正；拔刀、收刀、守勢、吊掛、吊掛移動 | 605 個 CPU 網格取樣無嚴重拉伸；43 組骨架 clip hash 相同，手部、軀幹與道具位置完全一致。13:40 確認網頁上線；實際 WebGL／手機播放待驗收。 |
 | V47 | Dot-umi | 2026-12-29 15:38（合併） | [PR #27 / 0204bbe](https://github.com/JackHsiao530/moonshadow-ninja/pull/27) | 蒼真 2.68 秒連續三段演出、跨步重心轉移、騰空抬膝雙手握持及低馬步落地 | 161 個 CPU 網格取樣無嚴重拉伸；其餘 40 組骨架 clip hash 相同；保留 V46 其他動作及前版比較。[Actions 成功](https://github.com/JackHsiao530/moonshadow-ninja/actions/runs/52474453730)，15:49 已確認公開 HTML 一致；Jack 播放回報肘反折、舉刀穿頭及左手收勢扭曲。 |
-| V48 | Dot-umi | 待部署（2026-12-29） | dot/v48-male-elbow-hinge（基於 0204bbe） | 蒼真三連擊人體屈肘面、前臂旋轉、手腕限制及第三擊避頭／收勢 | 161 個 CPU 取樣雙肘正向屈曲、雙手及臂部對頭部三角面無交叉、第三擊雙手互相無交叉；無嚴重網格拉伸；21 個代表影格道具包絡未見人物交點。其餘 40 組 clip 與三連擊非手臂 tracks 相同；仍待 Jack 實際 WebGL／手機驗收。 |
+| V48 | Dot-umi | 2026-12-29 16:20（上線核對） | [PR #28 / 549aeae](https://github.com/JackHsiao530/moonshadow-ninja/pull/28) | 蒼真三連擊人體屈肘面、前臂旋轉、手腕限制及第三擊避頭／收勢 | 161 個 CPU 取樣雙肘正向屈曲、雙手及臂部對頭部三角面無交叉、第三擊雙手互相無交叉；無嚴重網格拉伸；21 個代表影格道具包絡未見人物交點。其餘 40 組 clip 與三連擊非手臂 tracks 相同；16:20 公開 HTML SHA256 相符，Jack 實際播放回報手部扭曲與節奏不足。 |
+| V49 | Dot-umi | 待部署（2026-12-29） | dot/v49-male-combo-rebuild（基於 549aeae） | 蒼真試修前三斬重製、肩鎖骨聯動、掌心固定握軸、1.92 秒單次及選用 0.20 秒回正 | 161 個 CPU 取樣（含循環）雙肘正向屈曲、雙手／雙臂對頭部及雙手互相無三角面交叉，無嚴重網格拉伸，道具包絡射線未見人體交點。65 骨，V48 根位移及下肢 track 重定時相符，其他 40 組 clip hash 一致。實際 WebGL／手機播放待 Jack 驗收。 |
 
 後續更新請記錄版本、部署者、時間、commit/PR 與實際部署狀態。
